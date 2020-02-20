@@ -1,3 +1,7 @@
+To avoid having a headache:
+Check that the SIM works and has credit! Do this before playing with Pi's!
+
+
 GSM Backup Tracker
 
 Flash Raspbian Lite to an SD card (we’re using 32GB so we have space for photos)
