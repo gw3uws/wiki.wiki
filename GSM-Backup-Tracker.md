@@ -24,3 +24,10 @@ enable_uart=1
 `sudo python gsmtrack.py GSM phonenumber`
 
 
+Follow dave's tutorial for creating the start-up script; use bashrc to start the script on boot
+
+
+
+# Stopping the running script
+ps -A
+sudo kill -KILL [PID of python task]
