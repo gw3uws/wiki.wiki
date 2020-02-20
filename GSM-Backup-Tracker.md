@@ -30,4 +30,5 @@ Follow dave's tutorial for creating the start-up script; use bashrc to start the
 
 # Stopping the running script
 ps -A
+sudo kill -KILL [PID of bash task]
 sudo kill -KILL [PID of python task]
